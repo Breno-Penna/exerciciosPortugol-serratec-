@@ -1,13 +1,19 @@
 programa
 {
+	inclua biblioteca Util
+	
 	//Contagem Regressiva
 	funcao inteiro contagemRegressiva(inteiro n){
 		se(n == 0){
-			escreva(" ")
+			limpa()
+			
 			retorne 0
 		}senao{
 			//retorne n
-			escreva(" "+n)
+
+			limpa()
+			escreva("\n"+n)
+			Util.aguarde(1000)
 			retorne contagemRegressiva(n-1)
 		}
 	}
@@ -32,7 +38,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 110; 
+ * @POSICAO-CURSOR = 135; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
